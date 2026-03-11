@@ -36,7 +36,7 @@
     "name": "Perform and Visualize Breadth First Traversal",
     "short-name": "breadth-first-search",
     "repo": "https://github.com/virtual-labs/exp-breadth-first-search-au",
-    "tag": "v1.1.1",
+    "tag": "v1.2.1",
     "deploy": true
   },
   {
